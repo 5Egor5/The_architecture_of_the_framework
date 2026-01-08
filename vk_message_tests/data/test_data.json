@@ -1,0 +1,10 @@
+{
+  "login": "your_login",
+  "password": "your_password",
+  "access_token": "your_access_token",
+  "user_id": 123456789,
+  "test_message": "Тестовая отправка №{index}",
+  "image_path": "/path/to/test_image.jpg",
+  "video_path": "/path/to/test_video.mp4",
+  "audio_path": "/path/to/test_audio.mp3"
+}
